@@ -10,6 +10,7 @@
 ### ссылки
 
 * https://nim-lang.org
+* перевод учебника http://nim-lang.ru
 * форум https://forum.nim-lang.org
 * online запускалка https://wandbox.org/permlink/9qvzPvhvPhaSp96Q
 
