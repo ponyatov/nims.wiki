@@ -22,7 +22,7 @@
 
 ### таториалы
 
-* https://howistart.org/posts/nim/1/
+* https://howistart.org/posts/nim/1/ и [[перевод|nim1]]
 
 ### примеры программ
 
