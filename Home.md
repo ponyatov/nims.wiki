@@ -20,8 +20,14 @@
 * форум https://forum.nim-lang.org
 * online запускалка https://wandbox.org/permlink/9qvzPvhvPhaSp96Q
 
-### [[hello]]
-### [[FORTH]]
-### [[metaL]]
-### [[unikernel]]
-### [[droid]]
+### таториалы
+
+* https://howistart.org/posts/nim/1/
+
+### примеры программ
+
+#### [[hello]]
+#### [[FORTH]]
+#### [[metaL]]
+#### [[unikernel]]
+#### [[droid]]
