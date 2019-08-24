@@ -25,4 +25,17 @@ Nim устанавливается в ваш домашний каталог с 
 ```shell
 export PATH=$HOME/.nimble/bin:$PATH
 ```
+Проверить успешность установки можно просмотрев версии двух основный программ: транслятора и менеджера пакетов:
+```
+ponyatov@debian:~/dotfiles$ nimble -v
+nimble v0.10.2 compiled at 2019-08-24 18:09:47
+git hash: d7c637c6bcd9a2f306d1126edb9d242f7e316db0
 
+ponyatov@debian:~/dotfiles$ nim -v
+Nim Compiler Version 0.20.2 [Linux: amd64]
+Compiled at 2019-07-17
+Copyright (c) 2006-2019 by Andreas Rumpf
+
+git hash: 88a0edba4b1a3d535b54336fd589746add54e937
+active boot switches: -d:release
+```
