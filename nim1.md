@@ -146,5 +146,27 @@ ponyatov@debian:~/nims/nim1$ nimble init brainfuck
 ```
 * в последней версии Nim 0.20 появилась настройка проекта с меню, управляемым клавишей Tab
 
+Во вновь созданном каталоге `brainfuck/` 
+```
+$ find brainfuck/
+brainfuck/
+brainfuck/src
+brainfuck/src/brainfuck.nim
+brainfuck/brainfuck.nimble
 
+```
+файл конфигурации проекта `brainfuck.nimble` должен выглядеть так:
+```
+# Package
 
+version       = "0.0.1"
+author        = "Dmitry Ponyatov"
+description   = "tutorial @ https://howistart.org/posts/nim/1/"
+license       = "MIT"
+srcDir        = "src"
+bin           = @["brainfuck"]
+
+# Dependencies
+
+requires "nim >= 0.20.2"
+```
