@@ -183,9 +183,9 @@ docopt:
   license:     MIT
   website:     https://github.com/docopt/docopt.nim
 ```
-В оригинальном туториале библиотека `docopt` добавляется вручную, но правильнее использовать `nimble` из командной строки, чтобы он правильно добавил все
+В оригинальном туториале библиотека `docopt` добавляется вручную, но правильнее использовать `nimble` из командной строки, чтобы он правильно добавил все зависимости, и скомпилировал связанные библиотеки:
 ```sh
-ponyatov@debian:~/nims/nim1$ nimble install docopt
+$ nimble install docopt
 Downloading https://github.com/docopt/docopt.nim using git
   Verifying dependencies for docopt@0.6.8
  Installing regex@>= 0.7.4
