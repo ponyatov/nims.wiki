@@ -149,18 +149,15 @@ ponyatov@debian:~/nims/nim1$ nimble init brainfuck
 Во вновь созданном каталоге `brainfuck/` 
 ```
 $ find brainfuck/
-brainfuck/
-brainfuck/src
 brainfuck/src/brainfuck.nim
 brainfuck/brainfuck.nimble
-
 ```
 файл конфигурации проекта `brainfuck.nimble` должен выглядеть так:
 ```
 # Package
 
 version       = "0.0.1"
-author        = "Dmitry Ponyatov"
+author        = "Dennis Felsing"
 description   = "tutorial @ https://howistart.org/posts/nim/1/"
 license       = "MIT"
 srcDir        = "src"
@@ -169,4 +166,45 @@ bin           = @["brainfuck"]
 # Dependencies
 
 requires "nim >= 0.20.2"
+```
+Добавим пакет `docopt` к проекту, который мы хотим создать, как это описано в [документации на создание nimble-пакета](https://github.com/nim-lang/nimble/#creating-packages). В настоящее время Nimble поддерживает установку пакетов из локального каталога, и репозиториев Git и Mercurial. Поддерживается глобальная база данных (репозиторий) публичных пакетов (библиотек) для Nim, но вы можете указать конкретный репозиторий и hash любой библиотеки с GitHub или любого другого сайта, если вам нужна какая-то частная или ваша собственная библиотека.
+
+```sh
+ponyatov@debian:~/nims/nim1$ nimble search docopt
+     Error: Please run nimble refresh.
+ponyatov@debian:~/nims/nim1$ nimble refresh
+Downloading Official package list
+    Success Package list downloaded.
+ponyatov@debian:~/nims/nim1$ nimble search docopt
+docopt:
+  url:         https://github.com/docopt/docopt.nim (git)
+  tags:        command-line, arguments, parsing, library
+  description: Command-line args parser based on Usage message
+  license:     MIT
+  website:     https://github.com/docopt/docopt.nim
+```
+В оригинальном туториале библиотека `docopt` добавляется вручную, но правильнее использовать `nimble` из командной строки, чтобы он правильно добавил все
+```sh
+ponyatov@debian:~/nims/nim1$ nimble install docopt
+Downloading https://github.com/docopt/docopt.nim using git
+  Verifying dependencies for docopt@0.6.8
+ Installing regex@>= 0.7.4
+Downloading https://github.com/nitely/nim-regex using git
+  Verifying dependencies for regex@0.12.0
+ Installing unicodedb@>= 0.7.2
+Downloading https://github.com/nitely/nim-unicodedb using git
+  Verifying dependencies for unicodedb@0.7.2
+ Installing unicodedb@0.7.2
+   Success: unicodedb installed successfully.
+ Installing unicodeplus@>= 0.5.0
+Downloading https://github.com/nitely/nim-unicodeplus using git
+  Verifying dependencies for unicodeplus@0.5.0
+      Info: Dependency on unicodedb@>= 0.7 already satisfied
+  Verifying dependencies for unicodedb@0.7.2
+ Installing unicodeplus@0.5.0
+   Success: unicodeplus installed successfully.
+ Installing regex@0.12.0
+   Success: regex installed successfully.
+ Installing docopt@0.6.8
+   Success: docopt installed successfully.
 ```
