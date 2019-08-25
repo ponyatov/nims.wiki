@@ -103,3 +103,48 @@ real    0m0,001s
 ```
 Реально, на оптимизации `-O2` цикл просто был выкинут оптимизатором. Даже если бы разница по скорости была в 3-5 раз, это вполне приемлемая цена за язык с автоматическим управлением памятью, pythonic синтаксисом и полноценным [[метапрограммирование]]м (см. далее). На самом деле, если вам часто нужно решать вычислительные задачи, и скорость вычислений действительно критична, есть смысл посмотреть в сторону интеграции в Nim собственного специализированного компилятора, используя [[LLVM]].
 
+#### менеджер пакетов `nimble`
+
+Для создания нового проекта следует использовать пакетные менеджер `nimble`, который проинициализирует нужные файла конфигурации:
+```sh
+$ nimble init brainfuck
+ponyatov@debian:~/nims/nim1$ nimble init brainfuck
+      Info: Package initialisation requires info which could not be inferred.
+        ... Default values are shown in square brackets, press
+        ... enter to use them.
+      Using "brainfuck" for new package name
+      Using "Dmitry Ponyatov" for new package author
+      Using "src" for new package source directory
+    Prompt: Package type?
+        ... Library - provides functionality for other packages.
+        ... Binary  - produces an executable for the end-user.
+        ... Hybrid  - combination of library and binary
+        ... For more information see https://goo.gl/cm2RX5
+     Select Cycle with 'Tab', 'Enter' when done
+    Answer: binary
+    Prompt: Initial version of package? [0.1.0]
+    Answer: 0.0.1
+    Prompt: Package description? [A new awesome nimble package]
+    Answer: tutorial @ https://howistart.org/posts/nim/1/
+    Prompt: Package License?
+        ... This should ideally be a valid SPDX identifier. See https://spdx.org/licenses/.
+     Select Cycle with 'Tab', 'Enter' when done
+    Answer: MIT
+    Prompt: Package Backend?
+        ... c    - Compile using C backend.
+        ... cpp  - Compile using C++ backend.
+        ... objc - Compile using Objective-C backend.
+        ... js   - Compile using JavaScript backend.
+     Select Cycle with 'Tab', 'Enter' when done
+   Choices:> c <
+             cpp  
+             objc  
+             js  
+    Prompt: Lowest supported Nim version? [0.20.2]
+    Answer: 
+   Success: Package brainfuck created successfully
+```
+* в последней версии Nim 0.20 появилась настройка проекта с меню, управляемым клавишей Tab
+
+
+
