@@ -239,3 +239,43 @@ brainfuck
 # src/brainfuck.nim.cfg
 gcc.options.always = "-O0 -g3"
 ```
+
+#### сборка пакета
+
+Начнем программу:
+```nim
+echo "Welcome to brainfuck"
+```
+
+Мы могли бы скомпилировать ее, как мы делали это раньше для `hello.nim`, но поскольку мы уже настроили наш пакет, давайте сделаем сборку через nimble:
+```sh
+$ nimble build
+  Verifying dependencies for brainfuck@0.0.1
+      Info: Dependency on docopt@>= 0.6.8 already satisfied
+  Verifying dependencies for docopt@0.6.8
+      Info: Dependency on regex@>= 0.7.4 already satisfied
+  Verifying dependencies for regex@0.12.0
+      Info: Dependency on unicodedb@>= 0.7.2 already satisfied
+  Verifying dependencies for unicodedb@0.7.2
+      Info: Dependency on unicodeplus@>= 0.5.0 already satisfied
+  Verifying dependencies for unicodeplus@0.5.0
+      Info: Dependency on unicodedb@>= 0.7 already satisfied
+  Verifying dependencies for unicodedb@0.7.2
+   Building brainfuck/brainfuck using c backend
+```
+```sh
+$ ./brainfuck 
+Welcome to brainfuck
+```
+Для установки бинарного файла в нашей системе можно использовать `nimble install`, чтобы мы могли запустить его из любого места:
+```sh
+$ nimble install
+ Installing brainfuck@0.0.1
+   Building brainfuck/brainfuck using c backend
+   Success: brainfuck installed successfully.
+```
+По умолчанию собранные исполняемые файлы устанавливаются как расширение языковой системы Nim в ее bin-каталог:
+```sh
+$ which brainfuck
+/home/ponyatov/.nimble/bin/brainfuck
+```
