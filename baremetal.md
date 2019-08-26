@@ -23,9 +23,12 @@ $ cd ~/nims/os
 |panicoverride.nim|обработчики ошибок|
 
 #### `os.nim.cfg`
-* сборка без libc и операционной системы
+* сборка без libc и операционной системы\
+отсутствие любой из трех первых опций приводит к ошибке компиляции
 ```
 --os:standalone
+--deadCodeElim:on
+--gc:none
 ```
 #### `panicoverride.nim`
 ```Nim
