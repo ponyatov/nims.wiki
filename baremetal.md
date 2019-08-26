@@ -9,7 +9,7 @@
 
 ```sh
 $ cd ~/nims/cross
-$ make [HW=kvm|i486] [dirs gcc]
+$ make [HW=kvm|i486]
 ```
 
 ### минимально необходимый набор файлов
