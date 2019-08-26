@@ -14,12 +14,12 @@ $ make [HW=kvm|i486] [dirs gcc]
 
 ### минимально необходимый набор файлов
 ```sh
-$ cd ~/nims/os
+$ cd ~/nims/bare
 ```
 | | |
 |-|-|
-|os.nim|bare metal программа (ядро ОС)|
-|os.nim.cfg|настройки компилятора на standalone сборку|
+|bare.nim|bare metal программа (ядро ОС)|
+|bare.nim.cfg|настройки компилятора на standalone сборку|
 |panicoverride.nim|обработчики ошибок|
 
 #### `os.nim.cfg`
